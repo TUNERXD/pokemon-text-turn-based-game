@@ -4,9 +4,16 @@ A turn-based Pokémon game that runs in the terminal, written in Rust.
 
 I built this in my first year at KMITL as a midterm project, when we had only learned up to structs. All of the code is my own.
 
+Starter Selection
 ![Starter selection screenshot](screenshots/pokemon_selection.png)
+
+Menu
 ![Menu screenshot](screenshots/menu.png)
+
+Battle
 ![Battle screenshot](screenshots/battle.png)
+
+Catching Pokemon
 ![Catching Pokemon screenshot](screenshots/catch.png)
 
 ## Features
